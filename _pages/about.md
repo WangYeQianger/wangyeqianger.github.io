@@ -33,9 +33,8 @@ Yeqiang Wang's academic and research endeavors are centered around the cutting-e
 - **LLM (MLLM)**
 - **Embodied AI**
 
-You are welcome to contact him via email or WeChat.
-- **Email**:  **Wangyeqianger@126.com**
-- **WeChat**: **Muchenxixi_**
+You are welcome to contact him via email.
+- **Email**:  **wangyeqiang@sjtu.edu.cn**
 
 
 Other platform links:
