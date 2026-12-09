@@ -32,6 +32,7 @@ I am **Yeqiang Wang (王业强)**, a Ph.D. candidate in the Class of 2026 at the
 Yeqiang Wang's academic and research endeavors are centered around the cutting-edge domains of:
 - **LLM (MLLM)**
 - **Embodied AI**
+- **Agent**
 
 You are welcome to contact him via email.
 - **Email**:  **wangyeqiang@sjtu.edu.cn**
