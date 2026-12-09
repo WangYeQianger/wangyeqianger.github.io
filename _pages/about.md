@@ -29,12 +29,12 @@ redirect_from:
 I am **Yeqiang Wang (王业强)**, a Ph.D. candidate in the Class of 2026 at the School of Computer Science, [Shanghai Jiao Tong University (SJTU)](https://www.sjtu.edu.cn/). I am also a joint Ph.D. candidate with [Shanghai Innovation Institute (SII)](https://www.sii.edu.cn/main.htm). My research interests focus on Embodied Intelligence. I welcome academic discussions.
 
 # 📝 Research Interests
-Yeqiang Wang's academic and research endeavors are centered around the cutting-edge domains of:
+My academic and research endeavors are centered around the cutting-edge domains of:
 - **LLM (MLLM)**
 - **Embodied AI**
 - **Agent**
 
-You are welcome to contact him via email.
+You are welcome to contact me via email.
 - **Email**:  **wangyeqiang@sjtu.edu.cn**
 
 
@@ -47,15 +47,15 @@ Other platform links:
 <span class='anchor' id='-News'></span>
 # 🔥 News
 
-- <span style="color: red; font-weight: bold;">[2026/08]</span>   As the co-first author, Yeqiang has one paper accepted by <b>EMNLP (CCF-B, 2026).</b>
+- <span style="color: red; font-weight: bold;">[2026/08]</span>   As the co-first author, I have one paper accepted by <b>EMNLP (CCF-B, 2026).</b>
 
-- <span style="color: red; font-weight: bold;">[2025/09]</span>   As the co-second author, Yeqiang has one paper accepted by <b>NeurIPS (CCF-A, 2025).</b> 
+- <span style="color: red; font-weight: bold;">[2025/09]</span>   As the co-second author, I have one paper accepted by <b>NeurIPS (CCF-A, 2025).</b> 
 
-- <span style="color: red; font-weight: bold;">[2025/08]</span>   As the third author, Yeqiang has one paper accepted by <b>EMNLP (CCF-B, 2025).</b> 
+- <span style="color: red; font-weight: bold;">[2025/08]</span>   As the third author, I have one paper accepted by <b>EMNLP (CCF-B, 2025).</b> 
 
-- <span style="color: red; font-weight: bold;">[2025/03]</span>   As the first author, Yeqiang has one paper accepted by <b>JBHI (CCF-C, IF=6.7, 2025).</b> 
+- <span style="color: red; font-weight: bold;">[2025/03]</span>   As the first author, I have one paper accepted by <b>JBHI (CCF-C, IF=6.7, 2025).</b> 
 
-- <span style="color: red; font-weight: bold;">[2024/10]</span>   As the first author, Yeqiang has one paper accepted by <b>BIBM (CCF-B, 2024).</b> 
+- <span style="color: red; font-weight: bold;">[2024/10]</span>   As the first author, I have one paper accepted by <b>BIBM (CCF-B, 2024).</b> 
 
 
 
